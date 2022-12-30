@@ -1,3 +1,4 @@
+* Move to GitLab?
 * `vDef`:
    * QuasiNewton as previously implemented
    * Quasi-Newton using PETSc QN method and adjoint state for damage
