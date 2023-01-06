@@ -8,6 +8,8 @@
 * port `vDefP`, `vDefBT`, `vDefHF`, `vDefUpa`
 * Update [INSTALL.md](INSTALL.md)
 * Update Documentation
+* Update all tests and output
+* rebuild containers
 
 ## After 1.0.0:
 * Rewrite `m_MEF90_LinAlg.F90` to use stash and pointers
