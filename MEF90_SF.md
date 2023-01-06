@@ -20,7 +20,7 @@ In [`MEF90/m_MEF90_DMPlex.F90`](https://github.com/bourdin/mef90/MEF90/m_MEF90_D
 
    * [`MEF90VecCopySF`](MEF90VecCopySF)
    * [`MEF90IOSFCreate`](MEF90IOSFCreate)
-   * [`MEF90BoundaryIOSFCreate`](MEF90BoundaryIOSFCreate)
+   * [`MEF90FaceSetIOSFCreate`](MEF90FaceSetIOSFCreate)
    * [`MEF90ConstraintSFCreate`](MEF90ConstraintSFCreate)
 
 
