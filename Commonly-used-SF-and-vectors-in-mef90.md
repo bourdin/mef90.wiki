@@ -28,6 +28,6 @@ Boundary conditions are handled using PETSc constraints. As such, constrained de
    * `MEF90VecGlobalToLocalConstraint(g,c,l)`: given `global` vector `g`, and two local vectors `c` and `l`, copy all unconstrained values of `g` and all constrained values of `c` into `l`
    * `MEF90VecCreateIO(v,bs,sf)`: create an `IO` vector given the `XXXToIOSF` and block size `bs` (the parallel data layout of the `IO` vector is given by the leaves of the `sf`.
 
-Other functions (may need to be moved somewhere else):
+## Other functions (may need to be moved somewhere else):
    * `MEF90VecSetValuesFromOptions`: Fill values of a `local` vector using command line options
    * `MEF90VecSetBCValuesFromOptions`: Fill constrained values of a `local` vector using command line options
