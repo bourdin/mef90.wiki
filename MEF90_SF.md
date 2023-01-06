@@ -22,8 +22,6 @@ In [`MEF90/m_MEF90_DMPlex.F90`](https://github.com/bourdin/mef90/MEF90/m_MEF90_D
    * [`MEF90IOSFCreate`](MEF90IOSFCreate)
    * [`MEF90BoundaryIOSFCreate`](MEF90BoundaryIOSFCreate)
    * [`MEF90ConstraintSFCreate`](MEF90ConstraintSFCreate)
-   * [`MEF90VecSetValuesFromOptions`](MEF90VecSetValuesFromOptions)
-   * [`MEF90VecSetBCValuesFromOptions`](MEF90VecSetBCValuesFromOptions)
 
 
    * [`MEF90VecGlobalToLocalConstraint`](MEF90VecGlobalToLocalConstraint)
@@ -33,3 +31,6 @@ In [`MEF90/m_MEF90_DMPlex.F90`](https://github.com/bourdin/mef90/MEF90/m_MEF90_D
    * [`CreateCGlobalToLocalSF_Private`](CreateCGlobalToLocalSF_Private)
    * [`CreateSideSF_Private`](CreateSideSF_Private)
 
+Other functions:
+   * [`MEF90VecSetValuesFromOptions`](MEF90VecSetValuesFromOptions)
+   * [`MEF90VecSetBCValuesFromOptions`](MEF90VecSetBCValuesFromOptions)
