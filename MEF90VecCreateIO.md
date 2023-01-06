@@ -1,1 +1,0 @@
-Creates an `IO` vector from the 
