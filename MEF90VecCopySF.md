@@ -1,0 +1,1 @@
+wraps calls to `VecGetArray`, `SFBroadcast`, and `VecRestoreArray`. Can be used to copy the constrained values from one vector into another or to copy values from a `local` vector into an `IO` vector.
