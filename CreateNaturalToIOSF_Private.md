@@ -1,0 +1,1 @@
+create a SF used to broadcast from a `natural` to an `IO` vector (generalization of `VecScatterToZero` using `SF` and respecting block size
