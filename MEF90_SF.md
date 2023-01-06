@@ -18,18 +18,19 @@ Boundary conditions are handled using PETSc constraints. As such, constrained de
 ##  SF Functions
 In [`MEF90/m_MEF90_DMPlex.F90`](https://github.com/bourdin/mef90/MEF90/m_MEF90_DMPlex.F90)
 
-   * [`MEF90VecCopySF`](MEF90VecCopySF)
-   * [`MEF90IOSFCreate`](MEF90IOSFCreate)
-   * [`MEF90FaceSetIOSFCreate`](MEF90FaceSetIOSFCreate)
-   * [`MEF90ConstraintSFCreate`](MEF90ConstraintSFCreate)
-
-
-   * [`MEF90VecGlobalToLocalConstraint`](MEF90VecGlobalToLocalConstraint)
-   * [`MEF90VecCreateIO`](MEF90VecCreateIO)
+### `SF` creation
+   * `MEF90IOSFCreate`: Create the `SF` to move data from a `local` vector onto an `IO` vector saved as nodal or zonal values over the whole domain. 
+   * `MEF90FaceSetIOSFCreate`: Create the `SF` to move data from a `local` vector onto an `IO` vector saved as zonal values over all face sets. 
+   * `MEF90ConstraintSFCreate`: Create the `SF` to move data at constrained degrees of freedom between two `local` vectors
    * [`CreateNaturalToIOSF_Private`](CreateNaturalToIOSF_Private)
    * [`CreateLocalToCGlobalSF_Private`](CreateLocalToCGlobalSF_Private)
    * [`CreateCGlobalToLocalSF_Private`](CreateCGlobalToLocalSF_Private)
    * [`CreateSideSF_Private`](CreateSideSF_Private)
+
+## Broadcast operations using `SF`
+   * `MEF90VecCopySF: wraps calls to `VecGetArray`, `SFBroadcast`, and `VecRestoreArray`. Can be used to copy the constrained values from one `local` vector into another `local` vector or to copy values from a `local` vector into an `IO` vector.
+   * [`MEF90VecGlobalToLocalConstraint`](MEF90VecGlobalToLocalConstraint)
+   * [`MEF90VecCreateIO`](MEF90VecCreateIO)
 
 Other functions:
    * [`MEF90VecSetValuesFromOptions`](MEF90VecSetValuesFromOptions)
