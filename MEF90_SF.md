@@ -1,6 +1,16 @@
-Boundary conditions are handled using PETSc constraints. As such, constrained degrees of freedom are eliminated from `Global` but not from `Local` vectors. In ride to perform IO operations, we must add back the constrained dof and renumber / redistribute the vectors so that the ordering matches that of the input file and the distribution allows load-balance parallel IO.
+## Rationale
+Boundary conditions are handled using PETSc constraints. As such, constrained degrees of freedom are eliminated from `Global` but not from `Local` vectors. In order to perform IO operations, we must add back the constrained dof and renumber / redistribute the vectors so that the ordering matches that of the input file and the distribution allows load-balance parallel IO.
 
+## views into a vector:
+   * `local`: Petsc local vector with constraints (non-collective)
+   * `global`: Petsc global vector without constraints (collective)
+   * `cglobal`: Petsc global vector *with* constraints (collective)
+   * `natural`: `cglobal` reordered in the initial DM ordering (collective, all values on processor 0)
+   * `IO`: `natural` load-balanced (collective)
 
+`cglobal` and `natural` vectors are internal only. `IO` is only needed in order to implement new file formats
+
+## Functions
 In [`MEF90/m_MEF90_DMPlex.F90`](https://github.com/bourdin/mef90/MEF90/m_MEF90_DMPlex.F90)
 
    * [`MEF90VecCopySF`](MEF90VecCopySF)
