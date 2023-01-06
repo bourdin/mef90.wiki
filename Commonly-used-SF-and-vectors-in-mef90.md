@@ -11,8 +11,8 @@ Boundary conditions are handled using PETSc constraints. As such, constrained de
 `cglobal` and `natural` vectors are internal only. `IO` is only needed in order to implement new file formats
 
 ## `SF`
-   * `XXXToIOSF`,`IOToXXXSF`: used to copy from `local` to `IO` vectors and back using [`MEF90VecCopySF`](MEF90VecCopySF)
-   * `XXXConstraintsSF`: used to copy constrained values between `local` vectors using [`MEF90VecCopySF`](MEF90VecCopySF)
+   * `XXXToIOSF`,`IOToXXXSF`: used to copy from `local` to `IO` vectors and back using `MEF90VecCopySF`
+   * `XXXConstraintsSF`: used to copy constrained values between `local` vectors using `MEF90VecCopySF`
 
 ### `SF` creation
    * `MEF90IOSFCreate`: Create the `SF` to move data from a `local` vector onto an `IO` vector saved as nodal or zonal values over the whole domain. 
