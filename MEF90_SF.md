@@ -10,6 +10,11 @@ Boundary conditions are handled using PETSc constraints. As such, constrained de
 
 `cglobal` and `natural` vectors are internal only. `IO` is only needed in order to implement new file formats
 
+## `SF`
+   see for instance `m_DefMechCtx.F90`:
+   * `XXXToIOSF`,`IOToXXXSF`: `local` -> `IO` using [`MEF90VecCopySF`](MEF90VecCopySF)
+   * `boundaryToXXXSF`: used to copy constrained values between `local` vectors using [`MEF90VecCopySF`](MEF90VecCopySF)
+
 ## Functions
 In [`MEF90/m_MEF90_DMPlex.F90`](https://github.com/bourdin/mef90/MEF90/m_MEF90_DMPlex.F90)
 
