@@ -1,4 +1,3 @@
-* Move to GitLab?
 * `vDef`:
    * QuasiNewton as previously implemented
    * Try `TAO` for damage solver
@@ -11,5 +10,6 @@
 * rebuild containers
 
 ## After 1.0.0:
+* Move to GitLab?
 * Rewrite `m_MEF90_LinAlg.F90` to use stash and pointers
 * vDef quasi-Newton using PETSc QN method and adjoint state for damage
