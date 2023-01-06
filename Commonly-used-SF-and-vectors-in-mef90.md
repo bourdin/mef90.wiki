@@ -1,7 +1,7 @@
 ## Rationale
 Boundary conditions are handled using PETSc constraints. As such, constrained degrees of freedom are eliminated from `Global` but not from `Local` vectors. In order to perform IO operations, we must add back the constrained dof and renumber / redistribute the vectors so that the ordering matches that of the input file and the distribution allows load-balance parallel IO.
 
-## Views into a vector:
+## Views into a vector
    * `local`: Petsc local vector with constraints (non-collective)
    * `global`: Petsc global vector without constraints (collective)
    * `cglobal`: Petsc global vector *with* constraints (collective)
