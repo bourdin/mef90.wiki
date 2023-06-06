@@ -1,10 +1,10 @@
 * `vDef`:
    * QuasiNewton as previously implemented
-   * Try `TAO` for damage solver
+   * ~Try `TAO` for damage solver~
    * add back crack pressure, cohesive energy
 * port `ThermoElastoPlasticity`
 * port `vDefP`, `vDefUpa`, `vDefBT`, `vDefHF`
-* Update [INSTALL.md](INSTALL.md)
+* ~Update [INSTALL.md](INSTALL.md)~
 * Update Documentation
 * Update all tests and output
 * rebuild containers
