@@ -24,7 +24,7 @@ Boundary conditions are handled using PETSc constraints. As such, constrained de
    * `CreateSideSF_Private`: equivalent of a natural ordering of sides in exodus side sets
 
 ## Broadcast operations using `SF`
-   * `MEF90VecCopySF: wraps calls to `VecGetArray`, `SFBroadcast`, and `VecRestoreArray`. Can be used to copy the constrained values from one `local` vector into another `local` vector or to copy values from a `local` vector into an `IO` vector.
+   * `MEF90VecCopySF`: wraps calls to `VecGetArray`, `SFBroadcast`, and `VecRestoreArray`. Can be used to copy the constrained values from one `local` vector into another `local` vector or to copy values from a `local` vector into an `IO` vector.
    * `MEF90VecGlobalToLocalConstraint(g,c,l)`: given `global` vector `g`, and two local vectors `c` and `l`, copy all unconstrained values of `g` and all constrained values of `c` into `l`
    * `MEF90VecCreateIO(v,bs,sf)`: create an `IO` vector given the `XXXToIOSF` and block size `bs` (the parallel data layout of the `IO` vector is given by the leaves of the `sf`.
 
